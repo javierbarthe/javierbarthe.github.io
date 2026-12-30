@@ -1,8 +1,630 @@
----
-layout: home
-breadcrumb:
-  -
-    label: Posts
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Javier Barthe — Customer Engineer, Databases &amp; Data Cloud Architect</title>
+  <meta name="description" content="Data Cloud &amp; Distributed Systems Engineer with 17+ years architecting scalable databases, streaming platforms, and agentic AI systems.">
+  <link rel="canonical" href="https://javierbarthe.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Javier Barthe — Customer Engineer, Databases">
+  <meta property="og:description" content="Data Cloud &amp; Distributed Systems Engineer with 17+ years architecting scalable databases, streaming platforms, and agentic AI systems.">
+  <meta property="og:url" content="https://javierbarthe.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Javier Barthe — Customer Engineer, Databases">
+  <meta name="twitter:description" content="Data Cloud &amp; Distributed Systems Engineer with 17+ years architecting scalable databases, streaming platforms, and agentic AI systems.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <a href="#content" class="skip-link visually-hidden">Skip to content</a>
 
-# Index page
----
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-top">
+        <h1><a href="#about">Javier Barthe</a></h1>
+        <p class="role">Customer Engineer, Databases</p>
+        <p class="tagline">Architecting scalable cloud databases, streaming data platforms, and agentic AI systems.</p>
+        <p class="location">
+          <svg class="icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Buenos Aires, Argentina
+        </p>
+
+        <nav class="section-nav" aria-label="Sections">
+          <ul role="list">
+            <li>
+              <a href="#about" class="nav-link active" aria-current="location">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-label">About</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience" class="nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-label">Experience</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects" class="nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-label">Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="#credentials" class="nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-label">Credentials</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <ul class="social-links" role="list" aria-label="Social links">
+        <li>
+          <a href="https://github.com/javierbarthe" target="_blank" rel="noopener noreferrer">
+            <span class="visually-hidden">GitHub</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/javier-ernesto-barthe/" target="_blank" rel="noopener noreferrer">
+            <span class="visually-hidden">LinkedIn</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:javierbarthe@gmail.com">
+            <span class="visually-hidden">Email</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/Barthe_Javier" target="_blank" rel="noopener noreferrer">
+            <span class="visually-hidden">X (Twitter)</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </header>
+
+    <main id="content" class="site-main" tabindex="-1">
+      <section id="about" class="content-section" aria-labelledby="about-heading">
+        <div class="section-heading-wrap">
+          <h2 id="about-heading" class="section-heading">About</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Hands-on <strong>Data Cloud &amp; Distributed Systems Engineer</strong> with <strong>17+ years of experience</strong> architecting, migrating, and automating mission-critical database, replication, and enterprise data systems.
+          </p>
+          <p>
+            Currently a <strong>Customer Engineer, Databases at Google Cloud</strong>, partnering with enterprise organizations across Latin America to design scalable, high-availability architectures spanning <strong>Cloud Spanner</strong>, <strong>AlloyDB</strong>, <strong>BigQuery</strong>, <strong>Cloud Bigtable</strong>, <strong>Cloud Firestore</strong>, and <strong>Vertex AI</strong>. Focused on bridging production database engineering with <strong>agentic AI</strong> and low-level <strong>Change Data Capture (CDC)</strong>.
+          </p>
+          <p>
+            Passionate about sharing knowledge—serving as an <strong>Assistant Professor of Databases II</strong> at <strong>Universidad Tecnológica Nacional (UTN FRGP)</strong> since 2009, mentoring software and data engineers in relational design, performance tuning, and distributed data systems.
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="content-section" aria-labelledby="experience-heading">
+        <div class="section-heading-wrap">
+          <h2 id="experience-heading" class="section-heading">Experience</h2>
+        </div>
+        <ol class="card-list" role="list">
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2024 to Present">2024 — Present</p>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://cloud.google.com" target="_blank" rel="noopener noreferrer">
+                    Customer Engineer, Databases · Google Cloud
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Designing scalable, high-availability cloud database, active lakehouse, streaming, and ML serving architectures for enterprise banking, retail, fintech, and telecommunications organizations across Latin America. Building agentic AI solutions, low-level CDC pipelines, and database modernization benchmarks while collaborating with product engineering teams.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Cloud Spanner</li>
+                  <li class="tag">AlloyDB</li>
+                  <li class="tag">BigQuery</li>
+                  <li class="tag">Cloud Bigtable</li>
+                  <li class="tag">Cloud Firestore</li>
+                  <li class="tag">Vertex AI</li>
+                  <li class="tag">Google ADK</li>
+                  <li class="tag">Python</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2020 to 2024">2020 — 2024</p>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://www.delphix.com" target="_blank" rel="noopener noreferrer">
+                    Sales Manager &amp; Principal Solutions Architect · Delphix
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  First Hispanic employee leading technical presales through delivery across Hispanic LATAM and the Caribbean. Architected database virtualization, cloud database migrations, faster dev/test release workflows, and enterprise PII/PCI/PHI data masking across heterogeneous engines, building customer automations in Python, PowerShell, and Shell.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Oracle</li>
+                  <li class="tag">SQL Server</li>
+                  <li class="tag">SAP Sybase ASE</li>
+                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">MongoDB</li>
+                  <li class="tag">Data Masking</li>
+                  <li class="tag">Python</li>
+                  <li class="tag">Shell</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta">2020</p>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://www.kimberly-clark.com" target="_blank" rel="noopener noreferrer">
+                    Data Architect · Kimberly-Clark
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Optimized SAP HANA analytical modeling views for high-throughput reporting and defined enterprise SAP Data Lake architectures.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">SAP HANA</li>
+                  <li class="tag">Data Lake</li>
+                  <li class="tag">Data Modeling</li>
+                  <li class="tag">Performance Tuning</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2017 to 2020">2017 — 2020</p>
+              <div class="card-body">
+                <h3 class="card-title">Database Architect &amp; Consultant · dbTrust Consulting</h3>
+                <p class="card-description">
+                  Trusted technical advisor for banking institutions operating SAP Sybase core platforms. Built a scalable database metrics reporting dashboard, launched the firm’s Test Data Management partnership, and defined end-to-end cloud data architectures for IoT smart fleet monitoring across AWS and SAP Cloud.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">SAP Sybase ASE</li>
+                  <li class="tag">AWS</li>
+                  <li class="tag">SAP Analytics Cloud</li>
+                  <li class="tag">IoT Architecture</li>
+                  <li class="tag">Test Data Management</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2016 to 2017">2016 — 2017</p>
+              <div class="card-body">
+                <h3 class="card-title">Database Specialist (Level 3) · Luxoft / UBS</h3>
+                <p class="card-description">
+                  Delivered Level 3 production troubleshooting and development support across mission-critical banking teams and applications, executing weekend database migrations and High Availability (HA/DR) failover tests.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Banking Systems</li>
+                  <li class="tag">HA / DR</li>
+                  <li class="tag">Database Migrations</li>
+                  <li class="tag">Production Support</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2014 to 2016">2014 — 2016</p>
+              <div class="card-body">
+                <h3 class="card-title">Database Manager &amp; Tech Lead · Swiss Medical Group</h3>
+                <p class="card-description">
+                  Unified database and application delivery with database code versioning and proactive production/non-production monitoring. Led infrastructure migration to IBM Power 8 with HA/DR database replication, Linux database consolidation, and Data Warehouse and core billing workload migrations.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">IBM Power</li>
+                  <li class="tag">Replication &amp; HA/DR</li>
+                  <li class="tag">Data Warehouse</li>
+                  <li class="tag">Release Automation</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2013 to 2014">2013 — 2014</p>
+              <div class="card-body">
+                <h3 class="card-title">Database Specialist &amp; Consultant · Accusys Technology</h3>
+                <p class="card-description">
+                  SAP Sybase specialist consulting for banks running COBIS core banking in Argentina and across LATAM, executing root-cause troubleshooting, remediation plans, and automated database metrics ETL reporting.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">SAP Sybase</li>
+                  <li class="tag">COBIS Core Banking</li>
+                  <li class="tag">SQL Performance</li>
+                  <li class="tag">ETL</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <p class="card-meta" aria-label="2009 to 2013">2009 — 2013</p>
+              <div class="card-body">
+                <h3 class="card-title">Database Administrator &amp; Tech Lead · Swiss Medical Group</h3>
+                <p class="card-description">
+                  Administered Sybase and SQL Server environments and Data Warehouse ETL pipelines. Built an in-house web-based database and batch-process monitoring platform and automated DBA operations with shell scripting.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">SAP Sybase</li>
+                  <li class="tag">SQL Server</li>
+                  <li class="tag">ETL / DTS</li>
+                  <li class="tag">Shell Scripting</li>
+                  <li class="tag">Web Monitoring</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+        </ol>
+
+        <a class="section-cta" href="https://www.linkedin.com/in/javier-ernesto-barthe/" target="_blank" rel="noopener noreferrer">
+          View Full Career on LinkedIn
+          <svg class="arrow-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+      </section>
+
+      <section id="projects" class="content-section" aria-labelledby="projects-heading">
+        <div class="section-heading-wrap">
+          <h2 id="projects-heading" class="section-heading">Projects</h2>
+        </div>
+        <ul class="card-list" role="list">
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+                  <path d="M3 12a9 3 0 0 0 18 0"/>
+                </svg>
+                <span>RAG</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/ServerlessOSPgRAG" target="_blank" rel="noopener noreferrer">
+                    Serverless Open Source Postgres RAG
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Serverless retrieval-augmented generation pipeline built on open-source PostgreSQL and AlloyDB Express.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Python</li>
+                  <li class="tag">AlloyDB Express</li>
+                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">RAG</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="12" x="3" y="6" rx="2"/>
+                  <path d="M9 12h.01"/><path d="M15 12h.01"/>
+                  <path d="M12 2v4"/><path d="M8 18v3"/><path d="M16 18v3"/>
+                </svg>
+                <span>ADK / MCP</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/my-adk-agent-with-MCP-toolbox" target="_blank" rel="noopener noreferrer">
+                    ADK Database Agent with MCP Toolbox
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Conversational database agent built using Google Agent Development Kit (ADK) and MCP Toolbox for Databases.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Python</li>
+                  <li class="tag">Google ADK</li>
+                  <li class="tag">MCP Toolbox</li>
+                  <li class="tag">Gemini</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                </svg>
+                <span>PG / AI</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/AlloyDB_AI_Assistant" target="_blank" rel="noopener noreferrer">
+                    AlloyDB AI Assistant
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  In-database AI assistant integrating Gemini and vector similarity search directly inside AlloyDB for PostgreSQL.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">PL/pgSQL</li>
+                  <li class="tag">AlloyDB</li>
+                  <li class="tag">Gemini</li>
+                  <li class="tag">Vector Search</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/>
+                  <path d="M8.6 7.5 10.6 15.2"/><path d="M15.4 7.5 13.4 15.2"/><path d="M9 6h6"/>
+                </svg>
+                <span>GRAPH</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/Spanner_Graph_Cloud_Run" target="_blank" rel="noopener noreferrer">
+                    Spanner Graph on Cloud Run
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Serverless graph application pairing Cloud Spanner Graph with Google Cloud Run.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Python</li>
+                  <li class="tag">Cloud Spanner Graph</li>
+                  <li class="tag">Cloud Run</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
+                </svg>
+                <span>BENCH</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/FirestoreBenchmark" target="_blank" rel="noopener noreferrer">
+                    Firestore vs. MongoDB Benchmark
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Benchmarking toolkit for evaluating Cloud Firestore with MongoDB API compatibility during database migrations.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Cloud Firestore</li>
+                  <li class="tag">MongoDB</li>
+                  <li class="tag">Benchmarking</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>MASKING</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/delphix-masking-hispanic" target="_blank" rel="noopener noreferrer">
+                    Delphix Masking — Hispanic LATAM
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Enterprise data masking domains and compliance expressions tailored for Hispanic LATAM privacy regulations.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Shell</li>
+                  <li class="tag">Data Masking</li>
+                  <li class="tag">PII / PCI</li>
+                  <li class="tag tag-star" aria-label="3 GitHub stars">★ 3</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <div class="project-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"/>
+                  <line x1="12" x2="20" y1="19" y2="19"/>
+                </svg>
+                <span>OPS</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a class="card-link" href="https://github.com/javierbarthe/SybaseScripting" target="_blank" rel="noopener noreferrer">
+                    Sybase Scripting Toolkit
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </h3>
+                <p class="card-description">
+                  Shell and SQL scripts for SAP Sybase ASE, IQ, and Replication Server administration, diagnostics, and monitoring.
+                </p>
+                <ul class="tag-list" role="list" aria-label="Technologies used">
+                  <li class="tag">Shell</li>
+                  <li class="tag">SQL</li>
+                  <li class="tag">SAP Sybase</li>
+                  <li class="tag tag-star" aria-label="5 GitHub stars">★ 5</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+        </ul>
+
+        <a class="section-cta" href="https://github.com/javierbarthe?tab=repositories" target="_blank" rel="noopener noreferrer">
+          Browse All Repositories on GitHub
+          <svg class="arrow-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+      </section>
+
+      <section id="credentials" class="content-section" aria-labelledby="credentials-heading">
+        <div class="section-heading-wrap">
+          <h2 id="credentials-heading" class="section-heading">Credentials</h2>
+        </div>
+
+        <div class="credential-group">
+          <h3 class="credential-subheading">Google Cloud Certifications</h3>
+          <ul class="cert-grid" role="list">
+            <li class="cert-item">
+              <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+              <span>Professional Cloud Database Engineer</span>
+            </li>
+            <li class="cert-item">
+              <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+              <span>Professional Cloud Architect</span>
+            </li>
+            <li class="cert-item">
+              <svg class="cert-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+              <span>Generative AI Leader</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="credential-group">
+          <h3 class="credential-subheading">Education &amp; Teaching</h3>
+          <ol class="compact-list" role="list">
+            <li class="compact-item">
+              <span class="card-meta">2009 — Present</span>
+              <div>
+                <p class="compact-title">Assistant Professor, Databases II</p>
+                <p class="compact-org">Universidad Tecnológica Nacional (UTN FRGP)</p>
+              </div>
+            </li>
+            <li class="compact-item">
+              <span class="card-meta">2020 — 2022</span>
+              <div>
+                <p class="compact-title">Master in Technology</p>
+                <p class="compact-org">Universidad de Palermo</p>
+              </div>
+            </li>
+            <li class="compact-item">
+              <span class="card-meta">2010 — 2013</span>
+              <div>
+                <p class="compact-title">Bachelor Degree in Technology</p>
+                <p class="compact-org">Universidad de Palermo</p>
+              </div>
+            </li>
+            <li class="compact-item">
+              <span class="card-meta">2007 — 2010</span>
+              <div>
+                <p class="compact-title">Software Engineer / Analyst</p>
+                <p class="compact-org">Universidad Tecnológica Nacional (UTN)</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="credential-group">
+          <h3 class="credential-subheading">Languages</h3>
+          <p class="languages-line">
+            <strong>Spanish</strong> (Native) <span aria-hidden="true">·</span>
+            <strong>English</strong> (Professional — First Certificate in English) <span aria-hidden="true">·</span>
+            <strong>Portuguese</strong> (Conversational)
+          </p>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Crafted with semantic HTML, modern CSS, and zero third-party packages. Hosted on GitHub Pages. Design inspired by <a href="https://brittanychiang.com" target="_blank" rel="noopener noreferrer">Brittany Chiang</a>.
+        </p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
