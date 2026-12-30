@@ -191,6 +191,10 @@
     margin-block-end: 4rem;
   }
 
+  .content-section:last-child {
+    margin-block-end: 0;
+  }
+
   .error-shell {
     min-block-size: 100dvh;
     display: grid;
@@ -644,25 +648,6 @@
     color: var(--text-secondary);
     font-size: 0.95rem;
     line-height: 1.7;
-  }
-
-  .site-footer {
-    max-inline-size: 38rem;
-    padding-block-start: 1rem;
-    font-size: 0.85rem;
-    line-height: 1.6;
-    color: var(--text-muted);
-  }
-
-  .site-footer a {
-    color: var(--text-secondary);
-    font-weight: 500;
-    transition: color var(--transition-fast);
-  }
-
-  .site-footer a:hover,
-  .site-footer a:focus-visible {
-    color: var(--accent);
   }
 
   .error-code {
