@@ -5,7 +5,7 @@ Minimalist, zero-dependency professional portfolio for **Javier Barthe** — Cus
 ## Architecture
 
 - Pure semantic **HTML5**, modern **CSS** (cascade layers, custom properties, `:has()`, `prefers-reduced-motion`, `forced-colors`), and a lightweight vanilla **ES module**.
-- **Zero build step and zero third-party packages** (`Gemfile` / `Gemfile.lock` and legacy Jekyll files are archived on the `archive/jekyll-blog` branch).
+- **Zero build step and zero third-party packages** for zero maintenance overhead.
 - Includes `.nojekyll` so GitHub Pages serves the static files directly.
 
 ## Local Preview
